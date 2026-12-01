@@ -1,13 +1,18 @@
 {
   "expo": {
-    "name": "lab9_clima",
+    "name": "Weather App",
     "slug": "lab9_clima",
+    "scheme": "lab9-clima",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "backgroundColor": "#F4F6FA",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Allow Weather App to access your location to show current local weather."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -20,6 +25,16 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-font",
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Weather App to access your location to show current local weather."
+        }
+      ]
+    ]
   }
 }
